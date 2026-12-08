@@ -6,7 +6,7 @@
 
 Safari 打开本仓库的 Pages 地址，点「分享 → 添加到主屏幕」，就能像 App 一样打开。
 
-> 内测阶段，公网地址待开通后填进这里。
+公网地址：**https://1bleach.github.io/jingyu/**
 
 ## 安卓壳
 
