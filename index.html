@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0d1b26">
+<meta name="apple-mobile-web-app-title" content="鲸屿">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>鲸屿</title>
+<style>
+  :root { --bg:#0d1b26; --card:#15242f; --line:#22384a; --txt:#eaf6fb; --dim:#7f9cb0; --accent:#ff8fc2; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html, body { height:100%; }
+  body { margin:0; background:var(--bg); color:var(--txt);
+         font-family:-apple-system,"PingFang SC","Helvetica Neue",sans-serif;
+         display:flex; flex-direction:column; padding: max(70px, 9vh) 28px 44px;
+         -webkit-overflow-scrolling:touch; }
+  header { text-align:center; margin-bottom:48px; }
+  h1 { font-size:40px; margin:0 0 16px; letter-spacing:12px; font-weight:600;
+       text-indent:12px; }
+  h1 span { color:var(--accent); }
+  .sub { color:var(--dim); font-size:13px; letter-spacing:3px; margin:0; }
+  .card { display:flex; align-items:center; justify-content:space-between;
+          background:var(--card); border:1px solid var(--line); border-radius:22px;
+          padding:24px 24px; margin-bottom:14px; text-decoration:none; color:inherit; }
+  .card:active { background:#1b2f3d; }
+  .name { font-size:19px; font-weight:500; letter-spacing:1px; }
+  .note { font-size:13px; color:var(--dim); margin-top:6px; letter-spacing:.5px; }
+  .arrow { color:var(--accent); font-size:26px; margin-left:16px; opacity:.8; font-weight:300; }
+  footer { margin-top:auto; padding-top:34px; text-align:center; color:var(--dim);
+           font-size:12px; letter-spacing:2px; opacity:.75; }
+</style>
+</head>
+<body>
+<header>
+  <h1>鲸<span>屿</span></h1>
+  <p class="sub">海风 · 漫画 · 一点私藏</p>
+</header>
+<main>
+  <a class="card" href="https://comic18j-fufi.com">
+    <div><div class="name">漫画</div><div class="note">comic18j-fufi.com</div></div>
+    <div class="arrow">›</div>
+  </a>
+  <a class="card" href="https://qz62.com">
+    <div><div class="name">二次元宝藏</div><div class="note">qz62.com</div></div>
+    <div class="arrow">›</div>
+  </a>
+  <a class="card" href="https://www.hm4591t.vip:9527">
+    <div><div class="name">蜜桃视频</div><div class="note">随机跳转入口</div></div>
+    <div class="arrow">›</div>
+  </a>
+</main>
+<footer>只是一张海图，不存任何内容</footer>
+</body>
+</html>
